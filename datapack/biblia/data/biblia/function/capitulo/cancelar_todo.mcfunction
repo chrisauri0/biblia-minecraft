@@ -32,3 +32,6 @@ schedule clear biblia:capitulo/gen_05_p8
 schedule clear biblia:capitulo/gen_05_p9
 schedule clear biblia:capitulo/gen_05_p10
 schedule clear biblia:capitulo/gen_05_fin
+schedule clear biblia:capitulo/gen_04_ofrendas_check
+schedule clear biblia:capitulo/gen_04_ofrendas_auto
+bossbar set biblia:mision visible false
