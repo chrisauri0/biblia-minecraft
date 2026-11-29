@@ -18,3 +18,4 @@
 - 0.2.1: misiones con marcador lateral + actionbar (sin bossbar) y textos flotantes en Genesis 4 y en el Eden (arboles y rios).
 - 0.2.2: sin actionbar; un texto flotante por tarea que desaparece al cumplirla; lista lateral corta; chat solo con instrucciones y relato 7 s despues.
 - 0.3.0: Genesis 6-9 (Noe): 3 misiones (construir el arca por etapas, animales al arca, salir y altar), diluvio por capas con el arca flotando, monte Ararat, cuervo y paloma, arcoiris. Motor de misiones generico en biblia:mision/.
+- 0.4.0: Genesis 10-11: campamentos de Jafet, Cam y Sem; Babel con 2 misiones (ladrillos y la confusion de lenguas), torre que crece por niveles, dispersion; generaciones de Sem a Tare en pilares; salida de Ur a Haran.

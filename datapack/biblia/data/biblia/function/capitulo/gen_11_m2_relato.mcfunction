@@ -1,0 +1,1 @@
+execute as @a[scores={biblia_cap=7}] at @s run function biblia:capitulo/gen_01_aviso {titulo:"La confusion",ref:"Genesis 11:5-7",texto:"Descendio Dios para ver la ciudad y la torre que edificaban los hombres, y dijo: descendamos y confundamos alli su lengua, para que ninguno entienda el habla de su companero."}

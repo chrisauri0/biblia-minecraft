@@ -18,6 +18,8 @@ execute in minecraft:overworld run forceload add 2384 884 2432 916
 execute in minecraft:overworld run forceload add 2484 884 2516 916
 # Zona del diluvio (PRUEBA)
 execute in minecraft:overworld run forceload add 2575 875 2625 925
+# Llanura de Sinar / Babel (PRUEBA)
+execute in minecraft:overworld run forceload add 2675 875 2725 925
 
 # Motor de misiones: puntuaciones de las tareas (#t1, #t2, #t3, #suma) y lista de objetivos compartida
 scoreboard objectives add biblia_mision dummy

@@ -1,0 +1,1 @@
+execute as @a[scores={biblia_cap=7}] at @s run function biblia:capitulo/gen_01_aviso {titulo:"Hagamos ladrillo",ref:"Genesis 11:3-4",texto:"Y se dijeron unos a otros: vamos, hagamos ladrillo y cozamoslo con fuego. Edifiquemos una ciudad y una torre cuya cuspide llegue al cielo, y hagamonos un nombre."}
