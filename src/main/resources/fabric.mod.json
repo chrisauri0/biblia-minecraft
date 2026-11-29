@@ -12,6 +12,9 @@
 	"entrypoints": {
 		"main": [
 			"com.biblia.BibliaMod"
+		],
+		"client": [
+			"com.biblia.cliente.BibliaClient"
 		]
 	},
 	"depends": {

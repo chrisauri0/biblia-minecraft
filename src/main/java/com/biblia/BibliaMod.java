@@ -1,17 +1,16 @@
 package com.biblia;
 
+import com.biblia.entidad.Personajes;
 import net.fabricmc.api.ModInitializer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 /**
- * Punto de entrada del mod.
+ * Punto de entrada del mod (lado comun: servidor y cliente).
  *
- * La logica de la historia (capitulo actual, saltos, dialogos) vive en el datapack
+ * La logica de la historia (capitulo actual, saltos, misiones) vive en el datapack
  * (carpeta datapack/biblia). Este mod se encarga de lo que el datapack no puede:
- * interfaz propia, personajes animados, camara y otras mecanicas.
- *
- * Por ahora solo registra que se cargo. Las siguientes funciones se anaden aqui.
+ * personajes con skin propia, interfaz, camara y otras mecanicas.
  */
 public class BibliaMod implements ModInitializer {
 	public static final String MOD_ID = "biblia";
@@ -19,6 +18,7 @@ public class BibliaMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		Personajes.registrar();
 		LOGGER.info("Mod Biblia cargado.");
 	}
 }
