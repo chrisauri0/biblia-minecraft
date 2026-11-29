@@ -164,7 +164,34 @@ PERSONAJES = [
     # Abel: pastor, tunica clara de lana, manto pardo, joven sin barba
     dict(nombre="abel", delgado=False, piel="#c4906a", pelo="#6a4426", tunica="#e2d6bc", cinto="#7a5434",
          manga=4, falda=8, largo_pelo=5, banda="#7a5434"),
+    # Querubin: tunica blanca con cinto y banda dorados, pelo dorado
+    dict(nombre="querubin", delgado=False, piel="#e6c6a2", pelo="#d8b048", tunica="#f2efe6", cinto="#d4a020",
+         manga=7, falda=10, largo_pelo=6, banda="#d4a020", ojos="#3a5aa0"),
 ]
+
+def serpiente():
+    """Textura de 64x32 para SerpienteModel (mismas posiciones que texOffs en el modelo)."""
+    r = random.Random("serpiente")
+    img = Image.new("RGBA", (64, 32), (0, 0, 0, 0))
+    px = img.load()
+    verde, claro, vientre = hexa("#3a5a28"), hexa("#6e8c38"), hexa("#d8c88a")
+    cajas = [(0, 0, 3, 3, 4), (14, 0, 3, 3, 4), (28, 0, 3, 3, 4), (42, 0, 3, 3, 4),
+             (0, 7, 3, 3, 4), (14, 7, 2, 2, 4), (26, 7, 2, 2, 4), (38, 7, 1, 1, 4), (0, 14, 4, 3, 4)]
+    for x, y, w, h, d in cajas:
+        for nombre, (x0, y0, ww, hh) in caras(x, y, w, h, d).items():
+            for j in range(hh):
+                for i in range(ww):
+                    c = vientre if nombre == "bottom" else (claro if (i + j + x0) % 3 == 0 else verde)
+                    px[x0 + i, y0 + j] = variar(c, r, 6)
+    # Ojos en el frente de la cabeza (caja 4x3x4 en 0,14: frente en 4,18)
+    for i in (0, 3):
+        px[4 + i, 18] = (230, 190, 30, 255)
+    px[5, 20] = px[6, 20] = (30, 40, 20, 255)
+    # Lengua (1x0x2 en 16,14)
+    for i in range(6):
+        for j in range(2):
+            px[16 + i, 14 + j] = (170, 30, 40, 255)
+    return img
 
 if __name__ == "__main__":
     SALIDA.mkdir(parents=True, exist_ok=True)
@@ -176,6 +203,8 @@ if __name__ == "__main__":
         if previa:
             tiras.append(vista_previa(img, p["delgado"]))
         print("skin:", p["nombre"])
+    serpiente().save(SALIDA.parent / "serpiente.png")
+    print("textura: serpiente")
     if previa:
         ancho = sum(t.width for t in tiras) + 16 * (len(tiras) - 1)
         hoja = Image.new("RGBA", (ancho, tiras[0].height), (30, 30, 36, 255))

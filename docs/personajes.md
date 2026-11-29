@@ -17,3 +17,10 @@ Los personajes no caminan; miran a los jugadores cercanos. La historia los mueve
 
 Las skins base salen de `scripts/generar-skins.py` (pixel art simple). Para retocarlas, abre el PNG en un editor de
 skins o en Blockbench. OJO: si vuelves a correr el script, sobrescribe los PNG; quita del script los personajes que ya retocaste.
+
+## Serpiente (Genesis 3)
+Entidad `biblia:serpiente` con modelo propio (segmentos que ondulan, lengua). NBT `Erguida:1b` levanta la parte delantera.
+Textura: `assets/biblia/textures/entity/serpiente.png` (64x32; la genera `scripts/generar-skins.py`).
+
+## Querubin
+`biblia:personaje` con `Skin:"querubin"`, elitros en el pecho (alas) y espada dorada; las llamas de la espada salen de `tick.mcfunction`.
