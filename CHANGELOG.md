@@ -15,3 +15,6 @@
 - 0.1.8: el Eden usa altura fija y=64 (mundo superplano de vacio) y camino de salida.
 - 0.1.9: Genesis 4 (Cain y Abel, ciudad de Enoc) y Genesis 5 (genealogia en pilares) en la Tierra de Nod, via biblia:tierra/en.
 - 0.2.0: motor de misiones compartidas (barra de objetivos, tareas detectadas, salida de emergencia). Genesis 4: mision de las ofrendas.
+- 0.2.1: misiones con marcador lateral + actionbar (sin bossbar) y textos flotantes en Genesis 4 y en el Eden (arboles y rios).
+- 0.2.2: sin actionbar; un texto flotante por tarea que desaparece al cumplirla; lista lateral corta; chat solo con instrucciones y relato 7 s despues.
+- 0.3.0: Genesis 6-9 (Noe): 3 misiones (construir el arca por etapas, animales al arca, salir y altar), diluvio por capas con el arca flotando, monte Ararat, cuervo y paloma, arcoiris. Motor de misiones generico en biblia:mision/.

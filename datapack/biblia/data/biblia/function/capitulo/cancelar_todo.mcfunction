@@ -34,4 +34,31 @@ schedule clear biblia:capitulo/gen_05_p10
 schedule clear biblia:capitulo/gen_05_fin
 schedule clear biblia:capitulo/gen_04_ofrendas_check
 schedule clear biblia:capitulo/gen_04_ofrendas_auto
-bossbar set biblia:mision visible false
+scoreboard objectives setdisplay sidebar
+schedule clear biblia:capitulo/gen_04_ofrendas_relato
+schedule clear biblia:capitulo/gen_06_inicio
+schedule clear biblia:capitulo/gen_06_m1
+schedule clear biblia:capitulo/gen_06_m1_relato
+schedule clear biblia:capitulo/gen_06_m1_check
+schedule clear biblia:capitulo/gen_06_m1_auto
+schedule clear biblia:capitulo/gen_06_m1_listo
+schedule clear biblia:capitulo/gen_06_m2
+schedule clear biblia:capitulo/gen_06_m2_relato
+schedule clear biblia:capitulo/gen_06_m2_check
+schedule clear biblia:capitulo/gen_06_m2_auto
+schedule clear biblia:capitulo/gen_06_m2_listo
+schedule clear biblia:capitulo/gen_06_lluvia
+schedule clear biblia:capitulo/gen_06_capa
+schedule clear biblia:capitulo/gen_06_alto
+schedule clear biblia:capitulo/gen_06_recuerdo
+schedule clear biblia:capitulo/gen_06_baja
+schedule clear biblia:capitulo/gen_06_aves
+schedule clear biblia:capitulo/gen_06_m3
+schedule clear biblia:capitulo/gen_06_m3_relato
+schedule clear biblia:capitulo/gen_06_m3_check
+schedule clear biblia:capitulo/gen_06_m3_auto
+schedule clear biblia:capitulo/gen_06_m3_listo
+schedule clear biblia:capitulo/gen_06_pacto
+schedule clear biblia:capitulo/gen_06_arcoiris
+schedule clear biblia:capitulo/gen_06_fin
+scoreboard objectives setdisplay sidebar

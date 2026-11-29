@@ -16,7 +16,11 @@ execute in biblia:genesis run forceload add -32 -32 32 32
 # Mantiene cargada la zona del Eden (PRUEBA: coordenadas provisionales, cambiar al mapa real)
 execute in minecraft:overworld run forceload add 2384 884 2432 916
 execute in minecraft:overworld run forceload add 2484 884 2516 916
+# Zona del diluvio (PRUEBA)
+execute in minecraft:overworld run forceload add 2575 875 2625 925
 
-# Motor de misiones: puntuaciones de las tareas (#t1, #t2, #t3, #suma) y barra de objetivos compartida
+# Motor de misiones: puntuaciones de las tareas (#t1, #t2, #t3, #suma) y lista de objetivos compartida
 scoreboard objectives add biblia_mision dummy
-bossbar add biblia:mision {"text":"Mision"}
+# Lista de tareas de la mision actual (se muestra en el marcador lateral)
+scoreboard objectives add biblia_lista dummy {"text":"Mision","color":"gold"}
+scoreboard objectives modify biblia_lista numberformat blank

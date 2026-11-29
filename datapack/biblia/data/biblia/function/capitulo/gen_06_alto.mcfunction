@@ -1,0 +1,2 @@
+execute as @a[scores={biblia_cap=6}] at @s run function biblia:capitulo/gen_01_aviso {titulo:"Las aguas prevalecieron",ref:"Genesis 7:17-24",texto:"Las aguas crecieron y alzaron el arca sobre la tierra. Fueron cubiertos todos los montes altos, y solo quedo Noe y los que con el estaban en el arca. Las aguas prevalecieron ciento cincuenta dias."}
+schedule function biblia:capitulo/gen_06_recuerdo 500t

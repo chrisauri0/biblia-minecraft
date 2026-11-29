@@ -1,0 +1,1 @@
+execute as @a[scores={biblia_cap=6}] at @s run function biblia:capitulo/gen_01_aviso {titulo:"El arca",ref:"Genesis 6:13-21",texto:"Dios dijo a Noe: hazte un arca de madera, con aposentos, calafateada con brea, con una ventana arriba y la puerta a su lado. Toma tambien de todo alimento para ti y para los animales."}

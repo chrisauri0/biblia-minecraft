@@ -1,0 +1,1 @@
+execute as @a[scores={biblia_cap=6}] at @s run function biblia:capitulo/gen_01_aviso {titulo:"Sal del arca",ref:"Genesis 8:15-19",texto:"Dios dijo a Noe: sal del arca tu, tu mujer, tus hijos y las mujeres de tus hijos, y saca contigo a todos los animales, para que se multipliquen sobre la tierra."}

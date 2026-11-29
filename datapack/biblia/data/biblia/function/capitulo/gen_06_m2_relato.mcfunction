@@ -1,0 +1,1 @@
+execute as @a[scores={biblia_cap=6}] at @s run function biblia:capitulo/gen_01_aviso {titulo:"De dos en dos",ref:"Genesis 7:1-9",texto:"Dios dijo a Noe: entra tu y toda tu casa en el arca. De todo animal entraron con Noe de dos en dos, macho y hembra, y de los animales limpios siete parejas."}

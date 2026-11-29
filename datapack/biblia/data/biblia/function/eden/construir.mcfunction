@@ -11,3 +11,4 @@ fill ~-1 ~-2 ~3 ~1 ~-1 ~12 minecraft:water
 fill ~-1 ~-2 ~-12 ~1 ~-1 ~-3 minecraft:water
 # Arboles, flores y arbustos
 function biblia:eden/jardin
+function biblia:eden/rotulos
